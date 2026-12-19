@@ -1,0 +1,10 @@
+# Required (demo and tests run with only this)
+numpy>=1.24
+
+# Optional: enables the PyTorch local-training path in federated.py.
+# The project automatically falls back to NumPy when torch is absent.
+# torch>=2.0
+#
+# Optional: graph neural network experiments on the WSN topology
+# (see build_edge_index in federated.py). Not needed for the demo.
+# torch-geometric>=2.4
